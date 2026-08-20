@@ -1,6 +1,6 @@
 # homebrew-ldash
 
-Homebrew tap for [ldash](https://codeberg.org/md-weber/ldash) — a terminal dashboard TUI for hledger.
+Homebrew tap for [ldash](https://github.com/md-weber/ldash) — a terminal dashboard TUI for hledger.
 
 ## Install
 

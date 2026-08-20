@@ -1,22 +1,34 @@
 class Ldash < Formula
   desc "Terminal dashboard TUI for hledger — crypto portfolio, net worth, monthly income/expenses"
-  homepage "https://codeberg.org/md-weber/ldash"
+  homepage "https://github.com/md-weber/ldash"
   license "GPL-3.0-or-later"
-  version "1.3.1"
+  version "1.5.0"
 
   on_macos do
     on_arm do
-      url "https://codeberg.org/md-weber/ldash/releases/download/v#{version}/ldash-aarch64-apple-darwin.tar.gz"
-      sha256 "da6b88f7a94d77ba6ae54ac1ea14021c35c813856deda1f8a05496b1a5355938"
+      url "https://github.com/md-weber/ldash/releases/download/v#{version}/ldash-aarch64-apple-darwin.tar.gz"
+      sha256 "0f6e4b4f0e2a361a25d4114afc8e4b8a8177f89fac306242f2ba73f18d39b88a"
     end
     on_intel do
-      url "https://codeberg.org/md-weber/ldash/releases/download/v#{version}/ldash-x86_64-apple-darwin.tar.gz"
-      sha256 "5ba1ffa29bbb7c1702ab404f64d7db59a3cdb8a176cd32d6ac5274f27727a9d0"
+      url "https://github.com/md-weber/ldash/releases/download/v#{version}/ldash-x86_64-apple-darwin.tar.gz"
+      sha256 "bfcbddd3fde7e91512a3f2f0ea18c49446b0206d05f5ff67388f0c63cb779d42"
+    end
+  end
+
+  on_linux do
+    on_arm do
+      url "https://github.com/md-weber/ldash/releases/download/v#{version}/ldash-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b16370754bc30ec8745d1c8220b3980699ab3ddaede23506e33fda44dd06a681"
+    end
+    on_intel do
+      url "https://github.com/md-weber/ldash/releases/download/v#{version}/ldash-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7336bd7612368be7e508db6733e8c066c25656a343deab6406384da6a2701817"
     end
   end
 
   def install
     bin.install "ldash"
+    man1.install "ldash.1"
   end
 
   test do
